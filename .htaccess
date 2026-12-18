@@ -1,0 +1,4 @@
+<FilesMatch "^(config\.php|database\.sql|sample_data\.sql|README\.txt)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes
